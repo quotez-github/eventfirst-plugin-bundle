@@ -2,7 +2,7 @@
   "name": "eventfirst",
   "displayName": "eventfirst",
   "version": "1.0.0",
-  "description": "Ask Claude about the events you plan with eventfirst: their event plans, suppliers and quotes. Read-only.",
+  "description": "Ask Claude about the corporate events you plan with eventfirst: their event plans, suppliers and quotes. Read-only.",
   "author": {
     "name": "eventfirst",
     "email": "support@eventfirst.com",
