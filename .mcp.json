@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "eventfirst": {
+      "type": "http",
+      "url": "https://app.eventfirst.com/api/mcp"
+    }
+  }
+}
