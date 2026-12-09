@@ -14,5 +14,6 @@
   "keywords": ["events", "event-planning", "suppliers", "quotes", "venues"],
   "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://github.com/quotez-github/eventfirst-plugin-bundle#readme",
-  "privacyPolicyUrl": "https://www.eventfirst.com/en-us/privacy-policy"
+  "privacyPolicyUrl": "https://www.eventfirst.com/en-us/privacy-policy",
+  "termsOfServiceUrl": "https://www.eventfirst.com/en-us/customer-terms"
 }
