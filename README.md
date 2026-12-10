@@ -17,7 +17,8 @@ All tools only read.
 | List events | Your events, newest first |
 | Get event | One event: details, planning step, contact persons, event plans and their requirements with budgets |
 | List suppliers | An event's suppliers with status, whether they were asked for a quote, and suitability score |
-| Get supplier details | Description, capacity, why a supplier suits the event, and images |
+| Get supplier details | Description, capacity, why a supplier suits the event, and links to its images |
+| Get supplier images | A supplier's images as files, up to 10 per call, where your Claude plan and organization allow files from connectors |
 | List quotes | Quotes with status, totals with and without VAT, expiry and line items |
 | Get link to change an event | The link to the event in eventfirst, where you make changes yourself |
 
@@ -41,6 +42,7 @@ In eventfirst, open Account settings and find "MCP server". Every connected app 
 
 - The plugin contains no code, skills or hooks. It holds one reference to the remote MCP server at `https://app.eventfirst.com/api/mcp`.
 - Claude sends each tool call, with the ids it names, to that server. The server answers with data from the workspace you connected.
+- Supplier images are served from the same host, under `https://app.eventfirst.com/api/mcp/supplier-images`. Each link works for 1 hour. When Claude gets images as files, Anthropic's servers fetch them from there.
 - Sign-in uses OAuth with PKCE. The plugin stores no credentials and asks for none.
 - Nothing is sent to any other service.
 
